@@ -21,7 +21,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
 | Chu trình 1 · EU AI Act | @ZuyNoNguyen | | |
-| Chu trình 2 · Luật AI Việt Nam | | @ZuyNoNguyen | |
+| Chu trình 2 · Luật AI Việt Nam | @ninhtrinhdev | @ZuyNoNguyen | |
 | Chu trình 3 · NIST AI RMF | | | @ZuyNoNguyen |
 | Lab 8 | @ZuyNoNguyen (`ma-tran.csv`) | | |
 
