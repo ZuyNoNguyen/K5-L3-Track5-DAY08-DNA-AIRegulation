@@ -81,12 +81,8 @@
 
 ## Tuân thủ pháp luật về AI
 
-Điền ở Ngày 8.
-
-> Thay dòng "Điền ở Ngày 8." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi (Luật 134/2025; EU AI Act nếu có hệ thống dùng ở EU): <...>
-> - Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau: <link capstone/khung-ai/xep-loai-rui-ro.csv>
-> - Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: <...>
-> - Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành (ví dụ trước 2/12/2027 cho hệ thống thuộc Phụ lục III): <...>
-> - Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: <...>
+- Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi: CaseCo hoạt động tại Việt Nam (áp dụng Luật Trí tuệ nhân tạo 134/2025/QH15, Nghị định 142/2026/NĐ-CP, Quyết định 33/2026/QĐ-TTg và Luật 91/2025/QH15 về dữ liệu cá nhân) và có các hệ thống/tình huống áp dụng hoặc mở rộng sang thị trường EU như Ba Lan (áp dụng EU AI Act đã sửa đổi theo Digital Omnibus theo nơi hệ thống/đầu ra được sử dụng).
+- Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau: Trong bảng xếp loại danh mục 7 hệ thống (`A01`–`A11`), có **3 hệ thống** xếp **CAO** theo EU AI Act (**A05 Phát hiện cuốc xe gian lận**, **A08 Điểm an toàn lái xe (SafeScore)**, **A10 Duyệt nhanh hồ sơ tài xế (DriverFast)**) và **0 hệ thống** xếp **CAO** theo mức Việt Nam (cả 7 hệ thống đều xếp **THAP** hoặc **TRUNG_BINH** ở mức VN); cả 7 hệ thống đều có mức/bậc khác nhau giữa hai luật (đáng chú ý nhất là **A05**, **A08**, **A10** lệch **CAO** vs **THAP**, và **A06 Chatbot hỗ trợ khách** lệch **MINH_BACH** vs **TRUNG_BINH**).
+- Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: Chủ sở hữu hệ thống/nghiệp vụ phối hợp với bộ phận Quản trị rủi ro và Pháp chế tự phân loại rủi ro trước khi đưa vào sử dụng; **chức danh lãnh đạo nghiệp vụ phụ trách hệ thống** (như Giám đốc Vận hành tài xế, Giám đốc Sản phẩm khách hàng, Giám đốc Chăm sóc khách hàng hoặc Trưởng phòng Quản lý rủi ro tùy hệ thống) ký duyệt hồ sơ phân loại, còn IT và Data Engineering chỉ hỗ trợ kỹ thuật/dữ liệu.
+- Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành: (1) Minh bạch thông báo tương tác AI và tuân thủ nghĩa vụ cơ bản cho các hệ thống thuộc nhóm minh bạch/trung bình (`EU-T50-1`, `EU-T50-2`, `VN-MB`, `VN-PL`, `VN-TC`) trước **2026-12**; (2) Thiết lập giám sát của con người, đánh giá sự phù hợp/rủi ro và kiểm soát dữ liệu/nhật ký (`EU-HO`, `EU-CA`, `EU-AR`, `EU-D-WORK`, `EU-D-INFO`) trước mốc **2027-12** (và lộ trình trước **2/12/2027** theo yêu cầu rà soát); (3) Dừng ngay (`DUNG`) mọi hệ thống bị xếp **CAM** (như `U05 MoodCam` trong ma trận).
+- Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: Kết hợp **NIST AI RMF** (Govern, Map, Measure, Manage) để vận hành quản trị, đo lường thiên lệch/lỗi và xử lý rủi ro xuyên suốt vòng đời mô hình với **ISO/IEC 42001** làm hệ thống quản lý AI (AIMS) chuẩn hóa chính sách, phân quyền, hồ sơ tài liệu và cải tiến liên tục.
